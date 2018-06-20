@@ -21,3 +21,6 @@ rootLogger.appenderRef.qiniu.ref = qiniu
 基本上，上面的配置就足以让 rootLogger 将相关日志发送到七牛云大数据平台了。
 
 这里还有一步就是把下载到的压缩文件中的所有 jar 都放到 $ELASTIC_SEARCH_HOME/lib 目录下，然后启动 $ELASTIC_SEARCH_HOME/bin/elasticsearch 即可看到效果。
+
+通过七牛云大数据后台查看收集到的日志：
+![Pandora ES](http://devtools.qiniu.com/pandora-eslogs.png)
