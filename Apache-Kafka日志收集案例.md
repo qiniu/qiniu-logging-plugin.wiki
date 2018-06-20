@@ -19,3 +19,7 @@ log4j.appender.qiniu.workflowRegion = nb
 log4j.appender.qiniu.autoFlushInterval = 5
 ```
 
+然后我们第二步把下载的jar都放到 $KAFKA_HOME/libs 目录下。
+
+最后启动服务。
+
