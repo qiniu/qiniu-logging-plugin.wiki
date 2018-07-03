@@ -5,7 +5,7 @@
 ```
 log4j.rootLogger = info, qiniu
 
-log4j.appender.qiniu = com.qiniu.log4j.Log4jQiniuAppender
+log4j.appender.qiniu = com.qiniu.appender.Log4jQiniuAppender
 
 # change by yourself
 log4j.appender.qiniu.workflowName = logdemo1
@@ -13,10 +13,6 @@ log4j.appender.qiniu.pipelineRepo = logpipe1
 log4j.appender.qiniu.logdbRepo = logdb1
 log4j.appender.qiniu.accessKey = ak
 log4j.appender.qiniu.secretKey = sk
-
-# do not change unless you know what they are !!!
-log4j.appender.qiniu.workflowRegion = nb
-log4j.appender.qiniu.autoFlushInterval = 5
 ```
 
 然后我们第二步把下载的jar都放到 $KAFKA_HOME/libs 目录下。
