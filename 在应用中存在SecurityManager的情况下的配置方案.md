@@ -1,0 +1,1 @@
+https://github.com/qiniu/qiniu-logging-plugin/issues/15
