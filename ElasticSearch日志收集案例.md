@@ -24,3 +24,5 @@ rootLogger.appenderRef.qiniu.ref = qiniu
 
 通过七牛云大数据后台查看收集到的日志：
 ![Pandora ES](http://devtools.qiniu.com/pandora-eslogs.png)
+
+如果您测试中遇到 SecurityManager 相关的错误，请参考：https://github.com/qiniu/qiniu-logging-plugin/issues/15
